@@ -1,0 +1,38 @@
+# Vivado generated directories and project files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.srcs/
+*.xpr
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.wdb
+*.dcp
+*.bit
+*.ltx
+*.str
+*.pb
+*.rpt
+
+# Python generated files and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated image-processing data (regenerate from scripts)
+input_pixels.mem
+*_pixels.txt
+
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
